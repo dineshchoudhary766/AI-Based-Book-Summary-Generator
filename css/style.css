@@ -1,0 +1,26 @@
+  body {
+      font-family: 'Inter', sans-serif;
+  }
+
+  /* Custom style for file input */
+  .file-input-button {
+      cursor: pointer;
+      padding: 0.75rem 1rem;
+      border-radius: 0.5rem;
+      background-color: #4A5568;
+      /* gray-700 */
+      color: white;
+      border: 1px solid #718096;
+      /* gray-600 */
+      transition: background-color 0.2s;
+  }
+
+  .file-input-button:hover {
+      background-color: #2D3748;
+      /* gray-800 */
+  }
+
+  /* Hide the default file input */
+  input[type="file"] {
+      display: none;
+  }
